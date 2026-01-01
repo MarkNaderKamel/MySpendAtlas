@@ -5,6 +5,8 @@ My Spend Atlas is a **professional-grade personal finance application** built wi
 
 Unlike traditional expense trackers, My Spend Atlas focuses on **financial understanding and decision-making**, combining structured money management with **AI-powered insights**, advanced analytics, and a clean, modern user experience.
 
+This app provides financial information only and does not offer professional financial advice. All financial decisions remain the user’s responsibility.
+
 ---
 
 ## ✨ What Makes My Spend Atlas Different?
